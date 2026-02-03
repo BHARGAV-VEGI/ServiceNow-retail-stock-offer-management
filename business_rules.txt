@@ -1,0 +1,4 @@
+Business Rules Used:
+- Validate expiry date during record creation
+- Trigger notifications for near-expiry products
+- Update stock status automatically
